@@ -18,5 +18,5 @@ DB_CONFIG = {
     "database": os.getenv("DB_NAME", "ai_project"),
     "charset": "utf8mb4",
 }
-SERVER_PORT = int(os.getenv("PORT", "5000"))
+SERVER_PORT = int(os.getenv("PORT", "5050"))
 DEBUG = os.getenv("FLASK_DEBUG", "1") == "1"
